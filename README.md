@@ -34,4 +34,10 @@ Vortex is designed to be self-maintaining. The app periodically checks `update.j
 
 ---
 
-Developed with ❤️ by [Rajat](https://github.com/Rajat-Solankii)
+## 🙏 Credits
+
+Vortex is a fork of **[Nuvio Mobile](https://github.com/NuvioMedia/NuvioMobile)** by NuvioMedia and its contributors. Huge thanks to the Nuvio team for the open-source foundation this app is built on. Nuvio Mobile is licensed under the GNU General Public License v3.0, and Vortex keeps the same license with all upstream copyright notices preserved.
+
+---
+
+<p align="center">Made with 💖 by <a href="https://github.com/Rajat-Solankii">Rajat Solanki</a></p>
