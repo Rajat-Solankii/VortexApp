@@ -3,7 +3,8 @@
 Vortex is a media streaming app for Android built with **Kotlin** and **Compose Multiplatform**. Browse catalogs, keep a personal library across profiles, download for offline viewing and play everything in a fast custom player.
 
 <p>
-  <a href="https://github.com/Rajat-Solankii/VortexApp/releases/latest"><b>⬇️ Download the latest release</b></a> ·
+  <a href="https://watchvortex.me/android"><b>⬇️ Download for Android</b></a> ·
+  <a href="https://github.com/Rajat-Solankii/VortexApp/releases">All releases</a> ·
   <a href="https://www.watchvortex.me">Website</a>
 </p>
 
@@ -39,13 +40,13 @@ Vortex is a media streaming app for Android built with **Kotlin** and **Compose 
 
 ## 📦 Install
 
-1. Open the [latest release](https://github.com/Rajat-Solankii/VortexApp/releases/latest).
+1. Go to **[watchvortex.me/android](https://watchvortex.me/android)** or the [releases page](https://github.com/Rajat-Solankii/VortexApp/releases). Releases marked **Pre-release** are betas.
 2. Download the APK for your phone. Most phones use **`arm64-v8a`**; if unsure, pick **`universal`**.
 3. Open the file and allow installs from your browser or file manager when Android asks.
 
 After that, updates arrive inside the app.
 
-> **Coming from v1.3 or older?** Vortex 1.4 is a rebuilt app with a new package name, so it installs as a new app next to the old one. Sign in again, then you can uninstall the old version.
+> **Coming from v1.3 or older?** Vortex 1.4 (currently in beta) is a rebuilt app with a new package name, so it installs as a new app next to the old one. Sign in again, then you can uninstall the old version.
 
 ---
 
